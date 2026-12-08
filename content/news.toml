@@ -1,7 +1,13 @@
 [[news]]
+date = "2026-12"
+tag = "Service"
+content = "Appointed as an Associate Board Member of ***Built Environment and Power Systems***"
+links = [{ label = "Editorial board", url = "https://solarlits.com/journals/beps/editorial-board" }]
+
+[[news]]
 date = "2026-11"
 tag = "Service"
-content = "Named a co-chair of Session 3A, “AI-Enabled Building Control: Building Sensing and Decision-Making,” at the Building and Simulation Conference 2026 at Tongji University, Shanghai."
+content = "Served as session chair of “AI-Enabled Building Control: Building Sensing and Decision-Making” at the Building and Simulation Conference 2026, held at Tongji University in Shanghai."
 links = [{ label = "Certificate", url = "/services/bas-2026-tongji-convener-certificate.jpg" }]
 
 [[news]]
@@ -23,7 +29,7 @@ content = "Delivered the invited talk \"Fast flexibility quantification and resi
 [[news]]
 date = "2026-07"
 tag = "Service"
-content = "Selected as a Youth Editor of ***Building Simulation***"
+content = "Appointed as a Youth Editor of ***Building Simulation***"
 links = [
   { label = "Attachment", url = "/services/building-simulation-young-editor.jpg" },
 ]
@@ -103,7 +109,7 @@ links = [
 [[news]]
 date = "2025-09"
 tag = "Service"
-content = "Served as a Guest Editor for ***Buildings*** (ISSN 2075-5309). Special Issue: \"Smart and Sustainable Buildings: Advancing towards Net-Zero and Intelligent Control\""
+content = "Appointed as a Guest Editor for ***Buildings*** (ISSN 2075-5309). Special Issue: \"Smart and Sustainable Buildings: Advancing towards Net-Zero and Intelligent Control\""
 links = [
   { label = "Attachment", url = "/services/buildings-editor-certificate.jpg" },
   { label = "Source", url = "https://www.mdpi.com/journal/buildings/special_issues/4B12E57H42" },

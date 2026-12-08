@@ -1,7 +1,13 @@
 [[news]]
+date = "2026-12"
+tag = "服务"
+content = "获聘为 ***Built Environment and Power Systems*** 编委会成员"
+links = [{ label = "编委名单", url = "https://solarlits.com/journals/beps/editorial-board" }]
+
+[[news]]
 date = "2026-11"
 tag = "服务"
-content = "担任 2026 年建筑与仿真学术研讨会分论坛 3A「人工智能赋能建筑控制——建筑感知与决策」的共同主持人（上海同济大学）。"
+content = "担任 2026 年建筑与仿真学术研讨会「人工智能赋能建筑控制——建筑感知与决策」分论坛主席（上海同济大学）。"
 links = [{ label = "证书", url = "/services/bas-2026-tongji-convener-certificate.jpg" }]
 
 [[news]]
@@ -23,7 +29,7 @@ content = "在中国深圳举办的 The Innovation Conference on Energy 2026 作
 [[news]]
 date = "2026-07"
 tag = "服务"
-content = "入选 ***Building Simulation*** 青年编委"
+content = "获聘为 ***Building Simulation*** 青年编委"
 links = [
   { label = "附件", url = "/services/building-simulation-young-editor.jpg" },
 ]
@@ -103,7 +109,7 @@ links = [
 [[news]]
 date = "2025-09"
 tag = "服务"
-content = "担任 ***Buildings*** 期刊客座编辑（ISSN 2075-5309），特刊：\"Smart and Sustainable Buildings: Advancing towards Net-Zero and Intelligent Control\""
+content = "获聘为 ***Buildings*** 期刊客座编辑（ISSN 2075-5309），特刊：\"Smart and Sustainable Buildings: Advancing towards Net-Zero and Intelligent Control\""
 links = [
   { label = "附件", url = "/services/buildings-editor-certificate.jpg" },
   { label = "来源", url = "https://www.mdpi.com/journal/buildings/special_issues/4B12E57H42" },

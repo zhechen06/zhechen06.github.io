@@ -5,7 +5,7 @@
 \documentclass[11pt,a4paper]{article}
 
 % --------- Page geometry ---------
-\usepackage[a4paper,margin=21mm]{geometry}
+\usepackage[a4paper,margin=21mm,footskip=10mm]{geometry}
 
 % --------- Encoding & fonts ---------
 \usepackage{fontspec}
@@ -97,11 +97,11 @@
 \exhyphenpenalty=10000
 \emergencystretch=3em
 \pagestyle{fancy}
+\setlength{\footskip}{6.78mm}
 \fancyhf{}
 \renewcommand{\headrulewidth}{0pt}
 \renewcommand{\footrulewidth}{0pt}
-\fancyfoot[L]{\footnotesize\textcolor{white}{最近更新：2026年11月26日}}
-\fancyfoot[R]{\footnotesize 第 \thepage\ 页，共 \pageref*{LastPage} 页}
+\fancyfoot[C]{\begingroup\setlength{\parskip}{0pt}\normalfont\linespread{1}\fontsize{9bp}{11bp}\selectfont\color{darkblue}\makebox[\textwidth][l]{\textcolor{white}{最近更新：2026年12月8日}\hfill 第~\thepage~页，共~\pageref*{LastPage}~页}\endgroup}
 
 \newlength{\cvitemgap}
 \setlength{\cvitemgap}{3pt}
@@ -122,7 +122,7 @@
 % =============================================================================
 {\fontsize{16}{19}\selectfont\color{darkblue}\textbf{陈喆}}\par\vspace{3pt}
 {\fontsize{12}{14}\selectfont\textbf{理大杰出博士后}}\par
-香港理工大学建筑环境及能源工程\par
+香港理工大学建筑环境及能源工程学系\par
 % 香港九龙红磡漆咸道南181号，香港理工大学Z座ZN1001室\par
 \noindent\begin{tabularx}{\linewidth}{@{}l >{\centering\arraybackslash}X r@{}}
 \emailicon\href{mailto:zhechen@polyu.edu.hk}{zhechen@polyu.edu.hk} &
@@ -135,8 +135,8 @@
 % =============================================================================
 \cvsection{个人简介}{个人简介}
 \begin{tabularx}{\textwidth}{@{}X@{}}
-现为香港理工大学杰出博士后，并于2024年获得香港理工大学哲学博士学位，导师肖赋教授。此前，分别于2020年和2017年获得同济大学工学硕士（导师：许鹏教授）及南京航空航天大学工学学士学位。目前主要研究方向包括智能建筑能源系统可信人工智能、物理融合与概率建筑能源分析、基于 AI 智能体的自主建筑运维，以及电网交互建筑与能源灵活性。\\[3pt]
-累计发表 SCI 论文 34 篇，谷歌学术被引2,500次，h-index为20。以第一/通讯作者在\textit{Renewable and Sustainable Energy Reviews}、\textit{Advances in Applied Energy}、\textit{Sustainable Cities and Society}、\textit{Automation in Construction}、\textit{Applied Energy}、\textit{Energy}等国际期刊发表论文13篇；其中1篇入选ESI热点论文，3篇入选高被引论文。研究成果已在大型建筑冷站优化与云端控制场景中开展真实部署验证。现担任\textit{Building Simulation}（IF: 6.9, Q1）和\textit{Carbon Neutrality}（IF: 11.2, Q1）青年编委、\textit{Buildings}客座编辑及多个国际期刊审稿人。\\[3pt]
+现为香港理工大学杰出博士后，并于2024年获得香港理工大学哲学博士学位，导师肖赋教授。此前，分别于2020年和2017年获得同济大学工学硕士（导师：许鹏教授）及南京航空航天大学工学学士学位。目前主要研究方向包括智能建筑能源系统可信人工智能、物理信息融合人工智能、基于 AI 智能体的自主建筑运维，以及电网交互建筑与能源灵活性。\\[3pt]
+累计发表 SCI 论文 36 篇，谷歌学术被引2,600次，h-index为20。以第一/通讯作者在\textit{Renewable and Sustainable Energy Reviews}、\textit{Advances in Applied Energy}、\textit{Sustainable Cities and Society}、\textit{Automation in Construction}、\textit{Applied Energy}、\textit{Energy}等国际期刊发表论文14篇；其中1篇入选ESI热点论文，3篇入选高被引论文。研究成果已在大型建筑冷站优化与云端控制场景中开展真实部署验证。现担任\textit{Building Simulation}（IF: 6.9, Q1）和\textit{Carbon Neutrality}（IF: 11.2, Q1）青年编委、\textit{Buildings}客座编辑及多个国际期刊审稿人。\\[3pt]
 入选理大校长卓越博士生奖学金计划、理大杰出博士后研究员计划，荣获理大建设及环境学院年度优秀博士论文奖（本系唯一）。在国际建筑能源灵活性预测、分布式光伏预测、建筑负荷预测等竞赛中多次获得冠军，包括国际建筑能源灵活性预测挑战赛冠军（排名1/610，奖金AU\$10,000）、第一届粤港澳大湾区数据应用创新大赛冠军（奖金CN¥100,000）、智慧能源系统大数据分析赛冠军（排名1/513）、“AI大施杯”算法大赛冠军（排名1/331）等。
 \end{tabularx}
 
@@ -186,7 +186,7 @@
 2026 & \textbf{最佳口头报告奖}；\textbf{最佳论文提名}，The International Conference of Building and Simulation (BAS 2026) \cvtabrowgap
 2025 & \textbf{冠军（排名1/610，AU\$10,000）}，FlexTrack Challenge---Detecting Energy Flexibility in Buildings，AIcrowd、新南威尔士州政府与伍伦贡大学 \cvtabrowgap
 2025 & \textbf{理大建设及环境学院优秀博士论文奖}，香港理工大学（前2.5\%，本系唯一获奖者） \cvtabrowgap
-2024 & \textbf{理大杰出博士后研究员资助（HK\$841,040）}，香港理工大学；入围 RGC Junior Research Fellow Scheme（本系唯一提名人） \cvtabrowgap
+2024 & \textbf{理大杰出博士后研究员资助（HK\$841,040）}，香港理工大学；入围 RGC Junior Research Fellow（本系唯一提名人） \cvtabrowgap
 2024 & \textbf{Elsevier 高被引论文奖}，表彰2023年发表于\textbf{\textit{Advances in Applied Energy}}（IF: 18.3, Q1）的被引次数最高论文 \cvtabrowgap
 2023 & \textbf{冠军（CN¥100,000）}，第一届粤港澳大湾区数据应用创新大赛，深圳市发展和改革委员会 \cvtabrowgap
 2023 & \textbf{杰出控制奖}，第21届MDV中央空调设计应用大赛，美的楼宇科技 \cvtabrowgap
@@ -204,11 +204,11 @@
 % =============================================================================
 \cvsection{学术文章}{学术文章}
 
-\cvsubsection{期刊论文}{\color{darkblue}期刊论文}
+\cvsubsection{期刊论文}{\color{darkblue}期刊论文 \hfill {\small\normalfont\color{black} * 通讯作者}}
 \begin{enumerate}
 \item \me{Chen Z}, Xiao F*, Guo F, Yan J. Interpretable machine learning for building energy management: A state-of-the-art review. \journal{Advances in Applied Energy} 2023;9:100123. (IF: 18.3, Q1, Elsevier 高被引论文奖)
 \item \me{Chen Z}, Xiao F*, Guo F. Similarity learning-based fault detection and diagnosis in building HVAC systems with limited labeled data. \journal{Renewable and Sustainable Energy Reviews} 2023;185:113612. (IF: 18.0, Q1)
-\item \me{Chen Z}, Chen Y*, He R, Liu J, Gao M, Zhang L. Multi-objective residential load scheduling approach for demand response in smart grid. \journal{Sustainable Cities and Society} 2022;76:103530. (IF: 13.3, Q1, 国际埃尼奖提名论文)
+\item \me{Chen Z}, Chen Y*, He R, Liu J, Gao M, Zhang L. Multi-objective residential load scheduling approach for demand response in smart grid. \journal{Sustainable Cities and Society} 2022;76:103530. (IF: 13.3, Q1, 获 2023 年国际埃尼奖提名)
 \item \me{Chen Z}, Xiao F*, Chen Y. Multi-objective online optimization of building energy systems for improved control smoothness and efficiency. \journal{Automation in Construction} 2026;181:106604. (IF: 12.6, Q1)
 \item \me{Chen Z}, Zhang J, Xiao F*, Xu K, Chen Y. Development of a probabilistic cooling load prediction-based robust chiller sequencing strategy and its real-world implementation. \journal{Applied Energy} 2025;382:125213. (IF: 12.2, Q1)
 \item \me{Chen Z}, Zhang J, Xiao F*, Madsen H, Xu K. Probabilistic machine learning for enhanced chiller sequencing: A risk-based control strategy. \journal{Energy and Built Environment} 2025;6:783--95. (IF: 10.4, Q1)
@@ -219,15 +219,17 @@
 \item Han C, Chen Y*, Xu Y, \me{Chen Z}*. A novel short-term solar irradiance prediction framework with early classification. \journal{Sustainable Energy Technologies and Assessments} 2026;95:105579. (IF: 7.4, Q2, 通讯作者)
 \item Chen Y, \me{Chen Z}*. Short-term load forecasting for multiple buildings: A length sensitivity-based approach. \journal{Energy Reports} 2022;8:14274--88. (IF: 6.6, Q2, 通讯作者)
 \item Chen Y*, Guo M, Chen Z, \me{Chen Z}*, Ji Y. Physical energy and data-driven models in building energy prediction: A review. \journal{Energy Reports} 2022;8:2656--71. (IF: 6.6, Q2, 通讯作者, ESI热点论文, ESI高被引论文)
+\item Luo J, Yuan H, Chen Y*, \me{Chen Z}*. \href{https://doi.org/10.3390/en19235916}{\textcolor{black}{Optimal control for water-side economizer-based free cooling in HVAC systems: A case study of an office building in Shanghai}}. \journal{Energies} 2026;19(23):5916. (IF: 3.9, Q3, 通讯作者)
 \item Xu K, \me{Chen Z}, Xiao F*, Zhang J, Zhang H, Ma T. Semantic model-based large-scale deployment of AI-driven building management applications. \journal{Automation in Construction} 2024;165:105579. (IF: 12.6, Q1)
 \item Tang H, \me{Chen Z}, Li H, Wang S*. Risk-aware optimal dispatch of resource aggregators integrating NGBoost-based probabilistic renewable forecasting and bi-level building flexibility engagements. \journal{Engineering} 2025;53:76--89. (IF: 12.2, Q1)
 \item Chen Y, \me{Chen Z}, Xu P*, Li W, Sha H, Yang Z, et al. Quantification of electricity flexibility in demand response: Office building case study. \journal{Energy} 2019;188:116054. (IF: 10.1, Q1)
+\item Yao H, \me{Chen Z}, Zhang J, Li A, Xiao F*. \href{https://doi.org/10.1016/j.energy.2026.143380}{\textcolor{black}{Thermal–hydraulic modeling of central chilled water systems in buildings: A graph-based spatio-temporal approach}}. \journal{Energy} 2027;370:143380. (IF: 10.1, Q1)
 \item Chen Y*, \me{Chen Z}, Yuan X, Su L, Li K*. Optimal control strategies for demand response in buildings under penetration of renewable energy. \journal{Buildings} 2022;12:371. (IF: 3.4, Q2)
 \item Chen Y, \me{Chen Z}, Ding Y, Du Y*, Li B, Liu J, et al. Towards transformer winding deformation fault diagnosis under data scarcity: Integrating frequency response analysis with metric learning. \journal{IEEE Transactions on Dielectrics and Electrical Insulation} 2026. (IF: 3.3, Q2)
 \item Chen Y, Xu P*, \me{Chen Z}, Wang H, Sha H, Ji Y, et al. Experimental investigation of demand response potential of buildings: Combined passive thermal mass and active storage. \journal{Applied Energy} 2020;280:115956. (IF: 12.2, Q1)
 \item Song Z, Xiao F*, \me{Chen Z}, Madsen H. Probabilistic ultra-short-term solar photovoltaic power forecasting using natural gradient boosting with attention-enhanced neural networks. \journal{Energy and AI} 2025;20:100496. (IF: 9.7, Q1)
-\item Chen Y*, Yang Q*, \me{Chen Z}, Yan C, Zeng S, Dai M. Physics-informed neural networks for building thermal modeling and demand response control. \journal{Building and Environment} 2023;234:110149. (IF: 8.4, Q1)
-\item Chen Y*, Wang H*, \me{Chen Z}. Sensitivity analysis of physical regularization in physics-informed neural networks (PINNs) of building thermal modeling. \journal{Building and Environment} 2025;273:112693. (IF: 8.4, Q1)
+\item Chen Y*, Yang Q*, \me{Chen Z}, Yan C, Zeng S, Dai M. Physics-informed neural networks for building thermal modeling and demand response control. \journal{Building and Environment} 2023;234:110149. (IF: 8.4, Q1, ESI高被引论文)
+\item Chen Y*, Wang H*, \me{Chen Z}. Sensitivity analysis of physical regularization in physics-informed neural networks (PINNs) of building thermal modeling. \journal{Building and Environment} 2025;273:112693. (IF: 8.4, Q1, ESI高被引论文)
 \item Xiao Z, Zhang J, \me{Chen Z}, Xiao F*. Probabilistic building energy savings verification via triplet network-based adaptive reference day selection. \journal{Energy and Buildings} 2026;364:117664. (IF: 8.0, Q1)
 \item Chen Y*, Chen Z, \me{Chen Z}, Yuan X. Dynamic modeling of solar-assisted ground source heat pump using Modelica. \journal{Applied Thermal Engineering} 2021;196:117324. (IF: 7.5, Q1)
 \item Yuan H, Chen Y*, \me{Chen Z}. Investigation on electricity flexibility and demand-response strategies for grid-interactive buildings. \journal{Buildings} 2025;15:4368. (IF: 3.4, Q2)
@@ -265,6 +267,7 @@
 % =============================================================================
 %  PATENTS
 % =============================================================================
+\Needspace{8\baselineskip}
 \cvsection{发明专利}{发明专利}
 \begin{longtable}{@{}>{\raggedleft\arraybackslash}p{0.55cm}@{\hspace{0.35em}}p{\dimexpr\textwidth-0.90cm\relax}@{}}
 1. & 一种冷水机组控制方法、装置、设备及存储介质，CN118189539B。 \cvtabrowgap
@@ -307,6 +310,7 @@
 \begin{tabularx}{\textwidth}{@{}p{2.7cm} M@{}}
 青年编委 & \textbf{\textit{Building Simulation}}（IF: 6.9, Q1）\newline
            \textbf{\textit{Carbon Neutrality}}（IF: 11.2, Q1） \cvtabrowgap
+编委会成员 & \href{https://solarlits.com/journals/beps/editorial-board}{\textcolor{black}{\textbf{\textit{Built Environment and Power Systems}}}} \cvtabrowgap
 客座编辑 & \textbf{\textit{Buildings}}期刊客座编辑（ISSN 2075-5309），特刊：``\href{https://www.mdpi.com/journal/buildings/special_issues/4B12E57H42}{\textcolor{black}{Smart and Sustainable Buildings: Advancing towards Net-Zero and Intelligent Control}}'' \cvtabrowgap
 期刊评审 & \justifying\arraybackslash\setlength{\parindent}{0pt}\itshape Advanced Engineering Informatics, Applied Energy, Applied Thermal Engineering, Automation in Construction, Building and Environment, Building Simulation, Computers in Industry, Energy, Energy and Buildings, Energy Conversion and Management, Engineering Applications of Artificial Intelligence, IEEE Transactions on Smart Grid, Journal of Cleaner Production, Sustainable Cities and Society \cvtabrowgap
 协会会员 & 国际建筑性能模拟协会\newline（International Building Performance Simulation Association, IBPSA）\newline

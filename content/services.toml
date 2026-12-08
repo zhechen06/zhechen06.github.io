@@ -17,6 +17,12 @@ image = "/services/carbon-neutrality-young-editor.jpg"
 
 [[items]]
 section = "Journal Service"
+title = "Associate Board Member"
+content = "***Built Environment and Power Systems***"
+image = "/services/beps-journal-cover.jpg"
+
+[[items]]
+section = "Journal Service"
 title = "Guest Editor, Special Issue"
 content = "***Buildings*** (ISSN 2075-5309), Special Issue: [\"Smart and Sustainable Buildings: Advancing towards Net-Zero and Intelligent Control\"](https://www.mdpi.com/journal/buildings/special_issues/4B12E57H42)"
 image = "/services/buildings-editor-certificate.jpg"
@@ -30,7 +36,7 @@ content = "***Advanced Engineering Informatics***, ***Applied Energy***, ***Appl
 section = "Conference Service"
 title = "Session Chair, Building and Simulation Conference 2026"
 date = "2026"
-content = "Co-chair of Session 3A, “AI-Enabled Building Control: Building Sensing and Decision-Making”  \nNovember 2026, Tongji University, Shanghai, China"
+content = "Session chair of “AI-Enabled Building Control: Building Sensing and Decision-Making”  \nNovember 2026, Tongji University, Shanghai, China"
 image = "/services/bas-2026-tongji-convener-certificate.jpg"
 
 [[items]]
@@ -39,6 +45,7 @@ title = "Session Chair, ICDIES 2026"
 subtitle = "International Conference on Digital Intelligence for Energy Systems"
 date = "2026"
 content = "Session chair for the 2nd International Conference on Digital Intelligence for Energy Systems  \nOctober 2026, Wollongong, Australia"
+image = "/services/icdies-2026-student-competition.jpg"
 
 [[items]]
 section = "Conference Service"
