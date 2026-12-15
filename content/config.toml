@@ -2,7 +2,7 @@
 title = "Zhe Chen"
 description = "Personal academic homepage of Zhe (Barry) Chen, Distinguished Postdoctoral Fellow at The Hong Kong Polytechnic University."
 favicon = "/favicon.svg"
-last_updated = "December 8, 2026"
+last_updated = "December 15, 2026"
 
 [author]
 name = "Zhe (Barry) Chen"
@@ -21,7 +21,7 @@ location_details = [
   "Hung Hom, Kowloon, Hong Kong"
 ]
 google_scholar = "https://scholar.google.com/citations?user=2qgIJwwAAAAJ&hl=zh-CN"
-orcid = "https://orcid.org/my-orcid?orcid=0000-0003-4715-5651"
+orcid = "https://orcid.org/0000-0003-4715-5651"
 github = ""
 linkedin = "https://www.linkedin.com/in/zhe-chen-barry/"
 
